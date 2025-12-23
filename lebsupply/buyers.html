@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Buyers – LebSupply</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/tailwind.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0F4C81',
+                        secondary: '#2E8B57',
+                        accent: '#F4A261',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-white text-gray-800 antialiased">
+
+    <!-- Navigation (Same as index) -->
+    <nav class="fixed w-full bg-white z-50 transition-all duration-300 border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="flex items-center">
+                        <span class="text-2xl font-bold text-primary">Leb<span
+                                class="text-secondary">Supply</span></span>
+                    </a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html"
+                            class="text-gray-600 hover:text-primary px-3 py-2 rounded-md text-sm transition">Home</a>
+                        <a href="buyers.html"
+                            class="text-primary font-semibold hover:text-secondary px-3 py-2 rounded-md text-sm transition">For
+                            Buyers</a>
+                        <a href="suppliers.html"
+                            class="text-gray-600 hover:text-primary px-3 py-2 rounded-md text-sm transition">For
+                            Suppliers</a>
+                        <a href="about.html"
+                            class="text-gray-600 hover:text-primary px-3 py-2 rounded-md text-sm transition">About
+                            Us</a>
+                        <a href="contact.html"
+                            class="bg-primary text-white hover:bg-blue-800 px-4 py-2 rounded-full text-sm font-medium transition">Contact
+                            Us</a>
+                    </div>
+                </div>
+                <div class="-mr-2 flex md:hidden">
+                    <button id="mobile-menu-btn" type="button"
+                        class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none">
+                        <span class="sr-only">Open main menu</span>
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="hidden md:hidden bg-white border-t border-gray-100" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html"
+                    class="text-gray-600 hover:text-primary block px-3 py-2 rounded-md text-base">Home</a>
+                <a href="buyers.html" class="text-primary font-semibold block px-3 py-2 rounded-md text-base">For
+                    Buyers</a>
+                <a href="suppliers.html"
+                    class="text-gray-600 hover:text-primary block px-3 py-2 rounded-md text-base">For Suppliers</a>
+                <a href="about.html" class="text-gray-600 hover:text-primary block px-3 py-2 rounded-md text-base">About
+                    Us</a>
+                <a href="contact.html" class="text-secondary font-semibold block px-3 py-2 rounded-md text-base">Contact
+                    Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-primary text-white pt-32 pb-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">Simplify Your Purchasing</h1>
+            <p class="text-xl text-blue-100 max-w-2xl mx-auto">Focus on your customers. Let us handle the supply chain.
+            </p>
+        </div>
+    </header>
+
+    <!-- Why LebSupply for Buyers -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="flex flex-col justify-center">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-6">Stop Chasing Suppliers</h2>
+                    <p class="text-gray-600 mb-6 text-lg">Running a restaurant or market is hard enough. You shouldn't
+                        have to spend hours calling ten different suppliers just to restock your kitchen.</p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-check-circle text-secondary text-xl"></i>
+                            <span class="text-gray-700 font-medium">One consolidated invoice</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-check-circle text-secondary text-xl"></i>
+                            <span class="text-gray-700 font-medium">Compare prices instantly</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-check-circle text-secondary text-xl"></i>
+                            <span class="text-gray-700 font-medium">Next-day delivery reliability</span>
+                        </li>
+                    </ul>
+                    <div class="mt-8">
+                        <a href="contact.html"
+                            class="inline-block bg-primary text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-800 transition">Request
+                            Access</a>
+                    </div>
+                </div>
+                <div>
+                    <img src="https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                        alt="Restaurant purchasing" class="rounded-xl shadow-lg w-full h-80 object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900">What You Can Order</h2>
+                <p class="mt-2 text-gray-600">Everything you need, from trusted local distributors.</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <!-- Cat 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm text-center hover:shadow-md transition">
+                    <i class="fas fa-cheese text-4xl text-yellow-500 mb-4"></i>
+                    <h3 class="font-bold text-gray-900">Dairy & Cheese</h3>
+                </div>
+                <!-- Cat 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm text-center hover:shadow-md transition">
+                    <i class="fas fa-snowflake text-4xl text-blue-400 mb-4"></i>
+                    <h3 class="font-bold text-gray-900">Frozen Food</h3>
+                </div>
+                <!-- Cat 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm text-center hover:shadow-md transition">
+                    <i class="fas fa-wine-bottle text-4xl text-red-400 mb-4"></i>
+                    <h3 class="font-bold text-gray-900">Beverages</h3>
+                </div>
+                <!-- Cat 4 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm text-center hover:shadow-md transition">
+                    <i class="fas fa-bread-slice text-4xl text-orange-400 mb-4"></i>
+                    <h3 class="font-bold text-gray-900">Dry Food & Grains</h3>
+                </div>
+                <!-- Cat 5 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm text-center hover:shadow-md transition">
+                    <i class="fas fa-carrot text-4xl text-green-500 mb-4"></i>
+                    <h3 class="font-bold text-gray-900">Fresh Produce</h3>
+                </div>
+                <!-- Cat 6 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm text-center hover:shadow-md transition">
+                    <i class="fas fa-box-open text-4xl text-gray-500 mb-4"></i>
+                    <h3 class="font-bold text-gray-900">Packaging</h3>
+                </div>
+                <!-- Cat 7 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm text-center hover:shadow-md transition">
+                    <i class="fas fa-drumstick-bite text-4xl text-red-600 mb-4"></i>
+                    <h3 class="font-bold text-gray-900">Meat & Poultry</h3>
+                </div>
+                <!-- Cat 8 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm text-center hover:shadow-md transition">
+                    <i class="fas fa-pump-soap text-4xl text-teal-500 mb-4"></i>
+                    <h3 class="font-bold text-gray-900">Cleaning Supplies</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Same as index) -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div class="col-span-1 md:col-span-2">
+                    <span class="text-2xl font-bold text-white mb-4 block">Leb<span
+                            class="text-secondary">Supply</span></span>
+                    <p class="text-gray-400 max-w-sm">The digital bridge between Libanon's food businesses and
+                        suppliers. Smart ordering, better prices.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+                        <li><a href="buyers.html" class="hover:text-white transition">For Buyers</a></li>
+                        <li><a href="suppliers.html" class="hover:text-white transition">For Suppliers</a></li>
+                        <li><a href="about.html" class="hover:text-white transition">About Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-phone mr-2"></i> +961 1 234 567</li>
+                        <li><i class="fas fa-envelope mr-2"></i> hello@lebsupply.com</li>
+                        <li><i class="fab fa-whatsapp mr-2"></i> +961 3 123 456</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500 text-sm">
+                &copy; 2025 LebSupply. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Sticky Button -->
+    <a href="https://wa.me/96112345678" target="_blank" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
